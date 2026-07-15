@@ -1,0 +1,34 @@
+[
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "hook_event_name": "Notification",
+    "message": "Claude needs your permission",
+    "notification_type": "permission_prompt"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "hook_event_name": "Notification",
+    "message": "Claude needs your permission",
+    "notification_type": "permission_prompt"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "hook_event_name": "Notification",
+    "message": "Claude is waiting for your input",
+    "notification_type": "idle_prompt"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "hook_event_name": "Notification",
+    "message": "Claude is waiting for your input",
+    "notification_type": "idle_prompt"
+  }
+]

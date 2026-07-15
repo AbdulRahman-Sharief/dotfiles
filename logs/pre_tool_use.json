@@ -1,0 +1,322 @@
+[
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "find /Users/abdulrahmansharief/dotfiles -maxdepth 2 -type f | sort",
+      "description": "List all files in dotfiles repo"
+    },
+    "tool_use_id": "toolu_01MQBcptJGZCwzLQ3hr3ik7s"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "find /Users/abdulrahmansharief -maxdepth 3 -name \"*.md\" -path \"*/obsidian*\" 2>/dev/null | head -20; find /Users/abdulrahmansharief -maxdepth 3 -name \".obsidian\" -type d 2>/dev/null | head -5",
+      "description": "Find Obsidian vault location"
+    },
+    "tool_use_id": "toolu_01YZhb9qHYFCHsvfbPGFbPzk"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "ls /Users/abdulrahmansharief/Documents/Obsidian\\ Vault/ | head -20; ls /Users/abdulrahmansharief/Documents/Obsidian/ | head -20",
+      "description": "Check both Obsidian vault contents"
+    },
+    "tool_use_id": "toolu_014XK9TMR6u5W24wJTaMLykf"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "find /Users/abdulrahmansharief/dotfiles -maxdepth 3 -type f | grep -v .git | sort",
+      "description": "List all non-git files in dotfiles"
+    },
+    "tool_use_id": "toolu_01QiYx19zk5VgTbWHrKVSnDY"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/zsh/runcoms/zshrc"
+    },
+    "tool_use_id": "toolu_01UgzomPqxw5VQjbighSEvUy"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/nvim/init.lua"
+    },
+    "tool_use_id": "toolu_01MJuLtbWKGnN7T49WW6NR1N"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/nvim/lua/plugins.lua"
+    },
+    "tool_use_id": "toolu_01M6gUYengWBUKfmzE52MPE9"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/nvim/lua/remap.lua"
+    },
+    "tool_use_id": "toolu_01YJKx3i3DzVEeSVbfFqSNLn"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/nvim/lua/options.lua"
+    },
+    "tool_use_id": "toolu_01GeigvyNWJU8Fd3BQutWShW"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/nvim/lua/init.lua"
+    },
+    "tool_use_id": "toolu_015Na626H7u4A9ELrybMoU61"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/tmux/tmux.conf"
+    },
+    "tool_use_id": "toolu_01Tu7BQQqLR3PoVF3hj9b4gj"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/karabiner/karabiner.json"
+    },
+    "tool_use_id": "toolu_01SpRmKdCL75vyeAXmDPkLcq"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/git/gitconfig"
+    },
+    "tool_use_id": "toolu_014Lo2Ht3xjUXwTe2cWgnB7H"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/brew/packages"
+    },
+    "tool_use_id": "toolu_012pKFqmvteYqoyYN6QX9DyW"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/alacritty/alacritty.toml"
+    },
+    "tool_use_id": "toolu_01BCSm9DaqcKefDE23c6Ppcn"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/nvim/lua/neovide.lua"
+    },
+    "tool_use_id": "toolu_01Tus6ACh2zdeuYYQpQymG8f"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/opencode/config.json"
+    },
+    "tool_use_id": "toolu_01TzzEPiZcE1w1rX5timHzZp"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/cargo/packages"
+    },
+    "tool_use_id": "toolu_01R1DjP4u2ehdGs62xes1haY"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/zsh/runcoms/zpreztorc"
+    },
+    "tool_use_id": "toolu_01422xb8VrwajiMFmYLVqjNn"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Write",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/Documents/Obsidian/Ahmed Farghal Dotfiles \u2014 Setup Guide.md",
+      "content": "# Ahmed Farghal's Dotfiles \u2014 Setup Guide\n\n> **Who**: Ahmed Farghal (`AhmedSoliman` on GitHub, `me@asoli.dev`), ex-Meta SWE. His dotfiles live at `~/dotfiles` and are organised as one folder per tool, each with an `install.sh` that symlinks configs into place.\n\n---\n\n## The Big Picture\n\nAhmed's setup is built around a **terminal-first, keyboard-driven workflow**. The stack in one sentence: **Ghostty/Alacritty \u2192 tmux \u2192 Neovim**, with Zsh (Prezto + Starship) as the shell, Karabiner-Elements for keyboard remapping, and a unified Base16/Rose Pine colour theme across everything.\n\nHe has clearly used this setup at Meta (his `.sl` references to [Sapling](https://sapling-scm.com/), Meta's VCS, are woven throughout the Neovim config) and keeps it Rust-heavy on the toolchain side.\n\n---\n\n## Directory Map\n\n```\ndotfiles/\n\u251c\u2500\u2500 alacritty/     Terminal emulator config\n\u251c\u2500\u2500 brew/          Homebrew package list + install script\n\u251c\u2500\u2500 cargo/         Rust CLI tools list + install script\n\u251c\u2500\u2500 ctags/         Universal ctags config\n\u251c\u2500\u2500 fonts/         Hack Nerd Font (bundled)\n\u251c\u2500\u2500 git/           gitconfig with delta, aliases, etc.\n\u251c\u2500\u2500 ideavim/       IdeaVim config (for JetBrains IDEs)\n\u251c\u2500\u2500 karabiner/     Keyboard remapping rules\n\u251c\u2500\u2500 nvim/          Current Neovim config (Lua, lazy.nvim)\n\u251c\u2500\u2500 nvim.old/      Legacy Neovim config (VimPlug, CoC) \u2014 archived\n\u251c\u2500\u2500 opencode/      OpenCode AI coding assistant config\n\u251c\u2500\u2500 pip/           Python packages list\n\u251c\u2500\u2500 theme/         iTerm2 Solarized Dark theme\n\u251c\u2500\u2500 tmux/          tmux config + status bar\n\u251c\u2500\u2500 vim/           Plain Vim config (fallback)\n\u251c\u2500\u2500 zellij/        Zellij terminal multiplexer (alternative to tmux)\n\u2514\u2500\u2500 zsh/           Zsh config via Prezto framework\n```\n\n---\n\n## 1. Zsh (`zsh/`)\n\n**Framework**: [Prezto](https://github.com/sorin-ionescu/prezto) \u2014 a faster, more opinionated alternative to Oh-My-Zsh.\n\n**Key modules loaded** (`zpreztorc`):\n- `editor` \u2014 set to **vi keybindings** (he lives in modal editing everywhere)\n- `git` \u2014 Prezto's git integration\n- `completion`, `history`, `directory`, `utility`, `spectrum`, `terminal`\n\n**Shell behaviour** (`zshrc`):\n- `KEYTIMEOUT=1` \u2014 near-zero lag when pressing Escape (critical for vi-mode)\n- `^r` \u2192 reverse history search\n- **`ls` \u2192 `eza`** with icons and git status (`ll`, `lt`, `lll` variants)\n- **`vim` \u2192 `nvim`** \u2014 always uses Neovim\n- `hg` \u2192 `sl` (Sapling \u2014 Meta's VCS alias)\n- Colour theme switching: `dark` \u2192 Rose Pine Moon, `bright` \u2192 Rose Pine Dawn (Base16 shell)\n- **Starship** prompt (cross-shell, fast, git-aware)\n- `fzf` integration for fuzzy history/file search\n- Custom completions loaded from `~/.zfunc` (includes `_cargo`, `_rustup`, `_flamegraph`)\n- Supports a `~/.custom.zshrc` overlay for machine-specific overrides\n\n---\n\n## 2. Neovim (`nvim/`)\n\nThis is the centrepiece of the setup. Full Lua config, using **lazy.nvim** as the plugin manager.\n\n### Entry point: `init.lua`\nLoads four modules in order:\n1. `options` \u2014 editor settings\n2. `config.lazy` \u2014 plugin manager bootstrap\n3. `remap` \u2014 all keymaps\n4. `neovide` \u2014 GUI overrides (for Neovide)\n\nSupports a private overlay at `~/.config/nvim/layers/private/vimrc.vim` for machine-specific settings.\n\n### Editor Settings (`options.lua`)\nNotable choices:\n- **Relative line numbers** (`relativenumber`) \u2014 essential for vim motions\n- 80-char colour column\n- **Persistent undo** (10,000 levels, stored in `~/.vim/undo-dir`)\n- `scrolloff=8` \u2014 always 8 lines of context around cursor\n- `mouse=\"n\"` \u2014 mouse only in Normal mode (so you can still select text to copy to OS clipboard without yanking)\n- `clipboard=\"unnamed\"` \u2014 yanks go straight to macOS clipboard\n- Trailing whitespace auto-stripped on save for `.c`, `.cpp`, `.py`, `.rs`\n- `cursorline` enabled in Normal mode, disabled in Insert mode\n- Yank highlight flash (visual feedback after `y`)\n\n### Keymaps (`remap.lua`)\n\n| Key | Action |\n|-----|--------|\n| `<C-p>` | Telescope: find files |\n| `<C-b>` | Telescope: open buffers |\n| `<leader>f` | FzfLua: live grep (native, fast) |\n| `<leader>F` | FzfLua: grep visual selection |\n| `<leader>d` | Telescope: workspace diagnostics |\n| `<leader>r` | Telescope: resume last picker |\n| `<leader>x` | Rename word under cursor (global replace) |\n| `<leader><leader>` | Toggle between last two buffers |\n| `<leader>q` | Quit all |\n| `-` | Oil.nvim: open parent directory (float) |\n| `<leader>m` | Oil.nvim: open current directory (float) |\n| `<tab>` | Toggle fold |\n| `<F5>` | Toggle code outline (symbols) |\n| `g?` | Show floating LSP diagnostics |\n| `g/` | Clear search highlight |\n| `J` / `K` (visual) | Move selection up/down |\n| `>` / `<` (visual) | Indent and keep selection |\n| `n` / `N` | Search next/prev, **centred** (`nzz`) |\n| Arrow keys | **Disabled** \u2014 forces hjkl muscle memory |\n\n**The Karabiner trick**: `Ctrl+i` is remapped to `F6` at the OS level, and `F6` is mapped to `<C-i>` in Neovim. This solves the macOS terminal ambiguity between `Tab` and `Ctrl+i` in the vim jumplist.\n\n### Plugins (`plugins.lua`)\n\n**File navigation**\n- `oil.nvim` \u2014 file explorer that feels like a buffer (edit filenames like text)\n- `oil-lsp-diagnostics.nvim` \u2014 shows LSP errors in Oil\n- `telescope.nvim` + `fzf-native` \u2014 fuzzy finding\n- `fzf-lua` \u2014 native fzf integration (faster for live grep)\n\n**LSP & Language Support**\n- `mason.nvim` + `mason-lspconfig` \u2014 LSP server management\n- `nvim-cmp` + sources \u2014 autocompletion engine\n- `rustaceanvim` \u2014 best-in-class Rust LSP (rust-analyzer), with:\n  - `targetDir = true` \u2014 separate build target for rust-analyzer (avoids thrashing main build)\n  - Explicit exclusion of `.sl` (Sapling) dirs from indexing\n- `typescript-tools.nvim` \u2014 fast TypeScript LSP\n- `nvim-treesitter` \u2014 syntax highlighting, text objects\n- `treesitter-context` \u2014 shows current function/class at top of screen (max 1 line)\n- `LuaSnip` + `friendly-snippets` \u2014 snippets\n- `trouble.nvim` \u2014 diagnostics drawer\n- `fidget.nvim` \u2014 LSP progress spinner (bottom right)\n- `nvim-lsp-endhints` \u2014 inlay hints at end of line\n- `neogen` \u2014 docstring/annotation generator\n\n**Git**\n- `vim-fugitive` + `vim-rhubarb` \u2014 git commands + GitHub integration\n- `mini.diff` \u2014 gutter signs for both **Git and Sapling** diffs (custom Sapling source that calls `sl cat -r .`)\n\n**UI**\n- `lualine.nvim` \u2014 status line\n- `tinted-vim` \u2014 Base16 colour themes\n- `which-key.nvim` \u2014 shows pending keybinds after a delay\n- `outline.nvim` \u2014 code symbol outline\n- `nvim-notify` \u2014 better notifications\n- `nvim-ufo` \u2014 modern fold management\n- `nvim-lastplace` \u2014 restores cursor to last position per file\n\n**AI**\n- `supermaven-nvim` \u2014 AI completion (currently disabled via `condition = function() return false end`)\n- GitHub Copilot \u2014 commented out\n\n**Debugging**\n- `nvim-dap` + `nvim-dap-ui` \u2014 Debug Adapter Protocol\n\n**Misc**\n- `vim-sleuth` \u2014 auto-detects tab/space settings per file\n- `bigfile.nvim` \u2014 gracefully handles large files\n- `nvim-tmux-navigation` \u2014 seamless `Ctrl+hjkl` navigation between tmux panes and nvim splits\n- `tailwind-highlight.nvim` \u2014 Tailwind CSS colour previews\n\n### Neovide (`neovide.lua`)\nWhen running in [Neovide](https://neovide.dev/) (GPU-accelerated Neovim GUI):\n- Fast scroll animation (0.05s)\n- `Cmd+S` to save, `Cmd+C/V` for clipboard in all modes\n\n---\n\n## 3. tmux (`tmux/`)\n\n**Prefix**: `Ctrl+a` (screen-style, not the default `Ctrl+b`)\n\n**Key bindings**:\n\n| Key | Action |\n|-----|--------|\n| `<prefix> v` / `^V` | Vertical split (same dir) |\n| `<prefix> s` / `^S` | Horizontal split (same dir) |\n| `<prefix> \\|` | Vertical split |\n| `<prefix> -` | Horizontal split |\n| `M-0..9` | Jump to window by number (no prefix needed) |\n| `C-h/j/k/l` | Navigate panes (vim-aware \u2014 passes through to nvim) |\n| `M-h/j/k/l` | Resize panes |\n| `<prefix> e/E` | Sync/unsync input to all panes |\n| `<prefix> =` | Tiled layout |\n| `<prefix> r` | Reload config |\n| `Escape` | Enter copy mode |\n| `v` (copy mode) | Begin selection |\n\n**Notable settings**:\n- `escape-time 0` \u2014 no delay for Escape (critical for Neovim)\n- `history-limit 100000` \u2014 huge scrollback\n- `base-index 1` \u2014 windows start at 1 not 0\n- `renumber-windows on` \u2014 gaps close automatically after closing a window\n- `default-terminal \"ghostty\"` \u2014 tuned for Ghostty terminal with true colour\n- `allow-passthrough on` \u2014 needed for Base16 colour theme switching on the fly\n- Status bar at **top**, themed with Base16/tinted-theming\n- **TPM plugins**: tmux-sensible, base16-tmux, tmux-battery\n\n---\n\n## 4. Karabiner-Elements (`karabiner/`)\n\nThree critical remappings:\n\n1. **Caps Lock \u2192 Left Control** \u2014 the most common power-user remap, frees up Caps Lock for a much more useful key\n2. **Right Option \u2192 Hyper key** (`Shift+Cmd+Ctrl+Opt`) \u2014 creates a unique modifier for app-level shortcuts that never conflicts\n3. **`Ctrl+i` \u2192 `F6`** (then `F6` \u2192 `<C-i>` in Neovim) \u2014 fixes the Tab/Ctrl+i ambiguity in terminals so the Neovim jumplist works properly\n4. **`Cmd+k` \u2192 `Cmd+Shift+u`** (Slack only) \u2014 opens the hyperlink dialog in Slack\n\nOn his external keyboard, `Cmd` and `Option` are swapped (common when using a non-Apple keyboard that has Alt where Mac expects Cmd).\n\n---\n\n## 5. Git (`git/`)\n\n**Pager**: [delta](https://github.com/dandavison/delta) \u2014 syntax-highlighted diffs with side-by-side view and line numbers.\n\n**Key aliases**:\n\n| Alias | Command |\n|-------|---------|\n| `git sl` | Beautiful graph log with colours |\n| `git lg` / `lg1/2/3` | Three levels of decorated graph log |\n| `git ls` | Compact one-line log with relative dates |\n| `git st` | Short status |\n| `git amend` | `commit --amend` |\n| `git cleanup` | Delete all merged local branches |\n| `git dw` | Word-level diff |\n\n**Defaults**:\n- `pull.rebase = true` \u2014 always rebase on pull\n- `defaultBranch = main`\n- `gpgsign = false` \u2014 no GPG signing\n- Merge tool: `nvim -d` (vimdiff in Neovim)\n\n---\n\n## 6. Alacritty (`alacritty/`)\n\nA GPU-accelerated terminal (appears to be a secondary/fallback \u2014 the tmux config targets Ghostty as primary).\n\n**Font**: Hack Nerd Font, 14pt  \n**Cursor**: Beam shape, blinking  \n**Colour scheme**: Custom dark theme (near-black `#080809` background)  \n**`Cmd+Return`**: Toggle simple fullscreen  \n\n---\n\n## 7. Homebrew Packages (`brew/packages`)\n\nCore CLI tools installed via Homebrew:\n\n| Tool | Purpose |\n|------|---------|\n| `neovim` | Editor |\n| `tmux` | Terminal multiplexer |\n| `ripgrep` | Fast grep (used by Telescope/fzf) |\n| `fd` | Fast `find` replacement |\n| `eza` | Modern `ls` with icons + git |\n| `bat` | `cat` with syntax highlighting |\n| `dust` | Disk usage visualiser |\n| `fzf` | Fuzzy finder |\n| `glow` | Markdown renderer in terminal |\n| `sapling` | Meta's VCS (Mercurial-based) |\n| `universal-ctags` | Code tagging |\n| `tree-sitter-cli` | Treesitter grammar tool |\n| `luajit` | Lua runtime (for Neovim) |\n\n---\n\n## 8. Rust/Cargo Tools (`cargo/packages`)\n\n| Tool | Purpose |\n|------|---------|\n| `eza` | Modern ls (also in brew) |\n| `fd-find` | Fast find |\n| `ripgrep` | Fast grep |\n| `cargo-edit` | `cargo add/rm/upgrade` |\n| `cargo-tree` | Dependency tree |\n| `cargo-bloat` | Find what's making your binary large |\n| `cargo-outdated` | Check for outdated deps |\n| `cargo-deny` | License/security audit |\n| `cargo-license` | List all dependency licenses |\n| `cargo-workspaces` | Workspace management |\n| `proximity-sort` | Sort paths by proximity to cwd |\n\n---\n\n## 9. OpenCode (`opencode/`)\n\n[OpenCode](https://opencode.ai) is an AI coding assistant (terminal-based, similar to Claude Code).\n\nConfig:\n- **LSP enabled** \u2014 AI can see diagnostics and completions\n- **Chrome DevTools MCP** server attached (via `npx chrome-devtools-mcp@latest`)\n- **Plugins**: Anthropic auth + OpenAI Codex auth (supports both providers)\n- Ignored dirs: `node_modules`, `dist`, `.git`, `.sl`, `target`\n\n---\n\n## 10. IdeaVim (`ideavim/`)\n\nFor when he uses JetBrains IDEs \u2014 maps them to vim keybindings so the muscle memory transfers.\n\n---\n\n## 11. Colour Theming\n\nThe entire setup uses **Base16** / **tinted-theming** consistently:\n\n- **Shell**: `base16-shell` plugin, with `dark`/`bright` aliases switching between Rose Pine Moon and Rose Pine Dawn\n- **Neovim**: `tinted-vim` plugin reads the same Base16 theme\n- **tmux**: `base16-tmux` plugin + `tinted-theming` status bar config\n- **Alacritty**: custom dark colour palette that harmonises with the Base16 aesthetic\n\nThe `allow-passthrough on` in tmux makes it possible to change the theme in one terminal command and have it propagate to all tmux panes including running Neovim instances.\n\n---\n\n## The Sapling (Meta VCS) Integration\n\nA notable feature for someone who worked at Meta: Sapling (`sl`) is woven throughout:\n\n- **Zsh**: `hg` aliased to `sl` (Sapling's predecessor was Mercurial)\n- **Neovim `mini.diff`**: custom diff source that calls `sl cat -r .` to get the working copy parent, so gutter signs show `+/-/~` for Sapling repos exactly like they do for Git repos\n- **rust-analyzer**: `.sl` directories excluded from file indexing\n- **OpenCode**: `.sl` excluded from file watcher\n\n---\n\n## How Install Scripts Work\n\nEach subdirectory has an `install.sh`. The pattern is always the same:\n\n```bash\n# Example pattern:\nln -sf ~/dotfiles/nvim ~/.config/nvim\nln -sf ~/dotfiles/tmux/tmux.conf ~/.tmux.conf\n```\n\nYou run each install script once on a new machine. There is no top-level bootstrap script \u2014 you cherry-pick which tools you want.\n\n---\n\n## Quick Reference: What to Steal First\n\nIf you want to adopt pieces of this setup, the highest-value picks in order:\n\n1. **Karabiner**: Caps Lock \u2192 Ctrl alone is worth it. The Ctrl+i/F6 fix makes vim jumplist usable.\n2. **gitconfig**: Delta pager + the `lg` aliases make `git log` beautiful and actually readable.\n3. **tmux prefix \u2192 `Ctrl+a`** + the vim-aware pane navigation: seamless movement between editor and shell.\n4. **`zshrc` aliases**: `eza` as `ls`/`ll`/`lt`, nvim as vim, Starship prompt.\n5. **Neovim keymaps**: The search-centring (`nzz`), visual-mode move (`J`/`K`), and `<leader>x` for rename are all daily-use quality-of-life improvements.\n"
+    },
+    "tool_use_id": "toolu_016JMMoDkeQKkTC188EyTAys"
+  },
+  {
+    "session_id": "70b79d2a-a1c3-423e-be60-90a1a8e20e30",
+    "transcript_path": "/Users/abdulrahmansharief/.claude/projects/-Users-abdulrahmansharief-dotfiles/70b79d2a-a1c3-423e-be60-90a1a8e20e30.jsonl",
+    "cwd": "/Users/abdulrahmansharief/dotfiles",
+    "permission_mode": "default",
+    "effort": {
+      "level": "high"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "/Users/abdulrahmansharief/dotfiles/karabiner/install.sh"
+    },
+    "tool_use_id": "toolu_01P9keFt1ArMkWtMAx8itTsR"
+  }
+]
