@@ -23,6 +23,9 @@ fi
 autoload -Uz compinit
 compinit
 
+# Patched tinted-shell hooks (upstream tmux/fzf hooks are broken); see
+# ~/.dotfiles/tinted-theming/hooks/README.md.
+export BASE16_SHELL_HOOKS_PATH="$HOME/.dotfiles/tinted-theming/hooks"
 source "$HOME/.config/base16-shell/base16-shell.plugin.zsh"
 
 # No lag after we hit esc
@@ -57,16 +60,23 @@ unalias sl &> /dev/null
 
 if type starship &>/dev/null
 then
-  eval $(starship init zsh)
+  # Prompt hostname (starship's env_var.PROMPT_HOST) in the machine's tmux accent
+  # colour: ~/.tmux.host.conf (Ansible, host_vars host_color), else tmux-status.conf's
+  # default. Starship styles can't read variables, so the colour is baked in here.
+  host_color=31
+  [[ -r ~/.tmux.host.conf && "$(<~/.tmux.host.conf)" =~ '@host_color "colour([0-9]+)"' ]] && host_color=$match[1]
+  export PROMPT_HOST=$'\e[1;38;5;'${host_color}m${SSH_CONNECTION:+🌐 }${HOST%%.*}$'\e[0m'
+  unset host_color
+  eval "$(starship init zsh)"
 fi
 
 
 
 export WASMTIME_HOME="$HOME/.wasmtime"
 export PATH="$WASMTIME_HOME/bin:$PATH"
-export PATH="/opt/homebrew/opt/node@22/bin:$PATH"
-export LDFLAGS="-L/opt/homebrew/opt/node@22/lib"
-export CPPFLAGS="-I/opt/homebrew/opt/node@22/include"
+#export PATH="/opt/homebrew/opt/node@22/bin:$PATH"
+#export LDFLAGS="-L/opt/homebrew/opt/node@22/lib"
+#export CPPFLAGS="-I/opt/homebrew/opt/node@22/include"
 
 
 # Custom fzf config if exists
@@ -79,3 +89,8 @@ fi
 [ -f ~/.custom.zshrc ] && source ~/.custom.zshrc
 
 . "$HOME/.local/bin/env"
+
+# direnv: load per-directory .envrc files (only if direnv is installed)
+if (( $+commands[direnv] )); then
+  eval "$(direnv hook zsh)"
+fi
