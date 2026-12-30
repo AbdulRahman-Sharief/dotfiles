@@ -91,9 +91,6 @@ vim.opt.completeopt = { 'menu', 'menuone', 'noselect' }
 local cmp = require('cmp');
 local lspkind = require('lspkind')
 
--- Supermaven
-vim.api.nvim_set_hl(0, "CmpItemKindSupermaven", { fg = "#6CC644" })
-
 cmp.setup({
   -- Github Copilot and TAB
   mapping = {
@@ -115,7 +112,6 @@ cmp.setup({
   },
   sources = {
     -- Github copilot
-    { name = "supermaven", group_index = 2 },
     --    { name = "copilot",  group_index = 2 },
     -- Other sources
     { name = "nvim_lsp",   group_index = 2 },
@@ -153,7 +149,7 @@ cmp.setup({
     format = lspkind.cmp_format({
       mode = "symbol",
       max_width = 50,
-      symbol_map = { Copilot = "", Supermaven = "" }
+      symbol_map = { Copilot = "" }
     })
   },
   snippet = {
