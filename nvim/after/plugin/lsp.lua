@@ -197,3 +197,41 @@ vim.lsp.config['ruff'] = {
   },
 }
 vim.lsp.enable('ruff')
+
+-- YAML, with Kubernetes validation for the file patterns below.
+-- brew install yaml-language-server
+local yamlls = '/opt/homebrew/bin/yaml-language-server'
+if vim.fn.executable(yamlls) == 1 then
+  -- One pattern per extension: the server mishandles '*.{yaml,yml}' here.
+  local k8s_files = {}
+  for _, name in ipairs({
+    'k8s/**/*', 'kubernetes/**/*', 'manifests/**/*', '*.k8s',
+    'pod', 'deployment', 'service', 'ingress', 'configmap', 'secret',
+    'statefulset', 'daemonset', 'job', 'cronjob', 'namespace',
+    -- '!' excludes files that aren't Kubernetes manifests
+    '!kustomization', '!Chart', '!values*',
+  }) do
+    table.insert(k8s_files, name .. '.yaml')
+    table.insert(k8s_files, name .. '.yml')
+  end
+
+  vim.lsp.config('yamlls', {
+    -- Absolute path on purpose: nvim-lspconfig otherwise prefers a copy from the
+    -- project's node_modules, which would run code from any repo you open.
+    cmd = { yamlls, '--stdio' },
+    settings = {
+      redhat = { telemetry = { enabled = false } },
+      -- The server skips certificate checks on downloads unless this is set.
+      http = { proxyStrictSSL = true },
+      yaml = {
+        -- Don't fetch the general online schema catalogue.
+        schemaStore = { enable = false, url = '' },
+        -- Must stay on: it also picks the right schema for built-in kinds.
+        -- The dead local URL stops third-party downloads for custom resources.
+        kubernetesCRDStore = { enable = true, url = 'file:///custom-resource-schemas-disabled' },
+        schemas = { kubernetes = k8s_files },
+      },
+    },
+  })
+  vim.lsp.enable('yamlls')
+end
